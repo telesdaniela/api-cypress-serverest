@@ -99,4 +99,5 @@ cypress.config.js         # baseUrl da API
 
 ## Autora
 
-[telesdaniela](https://github.com/telesdaniela)
+- GitHub: [telesdaniela](https://github.com/telesdaniela)
+- LinkedIn: [telesdaniela](https://www.linkedin.com/in/telesdaniela/)
